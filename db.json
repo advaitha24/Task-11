@@ -1,0 +1,28 @@
+{
+  "employees": [
+    {
+      "employeeId": "1",
+      "name": "harshini",
+      "email": "harshini@gmail.com",
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "employeeId": "2",
+      "name": "prajakta",
+      "email": "prajakta@gmail.com"
+    },
+    {
+      "id": "3",
+      "employeeId": "3",
+      "name": "ridha",
+      "email": "ridha@gmail.com"
+    },
+    {
+      "id": "4",
+      "employeeId": "4",
+      "name": "tejaswi",
+      "email": "tejaswi@gmail.com"
+    }
+  ]
+}
